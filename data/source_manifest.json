@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://wasalt.sa/",
+    "source": "Wasalt",
+    "status": "unavailable",
+    "collected_at": "2026-12-17"
+  },
+  {
+    "url": "https://wasalt.sa/en",
+    "source": "Wasalt",
+    "status": "unavailable",
+    "collected_at": "2026-12-17"
+  },
+  {
+    "url": "https://wasalt.sa/en/properties-for-sale-in-riyadh",
+    "source": "Wasalt",
+    "status": "unavailable",
+    "collected_at": "2026-12-17"
+  },
+  {
+    "url": "https://wasalt.sa/en/properties-for-rent-in-riyadh",
+    "source": "Wasalt",
+    "status": "unavailable",
+    "collected_at": "2026-12-17"
+  },
+  {
+    "url": "https://wasalt.sa/en/properties-for-sale-in-jeddah",
+    "source": "Wasalt",
+    "status": "unavailable",
+    "collected_at": "2026-12-17"
+  },
+  {
+    "url": "https://wasalt.sa/en/projects",
+    "source": "Wasalt",
+    "status": "unavailable",
+    "collected_at": "2026-12-17"
+  },
+  {
     "url": "https://darglobal.co.uk/",
     "source": "DarGlobal",
     "title": "DarGlobal | International Luxury Real Estate Developer",
@@ -7583,42 +7619,6 @@
     "title": "Trump International Hotel & Tower Dubai | DarGlobal",
     "status": "scraped",
     "chunks": "11",
-    "collected_at": "2026-12-17"
-  },
-  {
-    "url": "https://wasalt.sa/",
-    "source": "Wasalt",
-    "status": "unavailable",
-    "collected_at": "2026-12-17"
-  },
-  {
-    "url": "https://wasalt.sa/en",
-    "source": "Wasalt",
-    "status": "unavailable",
-    "collected_at": "2026-12-17"
-  },
-  {
-    "url": "https://wasalt.sa/en/properties-for-sale-in-riyadh",
-    "source": "Wasalt",
-    "status": "unavailable",
-    "collected_at": "2026-12-17"
-  },
-  {
-    "url": "https://wasalt.sa/en/properties-for-rent-in-riyadh",
-    "source": "Wasalt",
-    "status": "unavailable",
-    "collected_at": "2026-12-17"
-  },
-  {
-    "url": "https://wasalt.sa/en/properties-for-sale-in-jeddah",
-    "source": "Wasalt",
-    "status": "unavailable",
-    "collected_at": "2026-12-17"
-  },
-  {
-    "url": "https://wasalt.sa/en/projects",
-    "source": "Wasalt",
-    "status": "unavailable",
     "collected_at": "2026-12-17"
   }
 ]
