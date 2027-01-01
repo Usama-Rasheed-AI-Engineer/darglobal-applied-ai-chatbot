@@ -3,37 +3,53 @@
     "url": "https://wasalt.sa/",
     "source": "Wasalt",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://wasalt.sa/en",
     "source": "Wasalt",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://wasalt.sa/en/properties-for-sale-in-riyadh",
     "source": "Wasalt",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://wasalt.sa/en/properties-for-rent-in-riyadh",
     "source": "Wasalt",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://wasalt.sa/en/properties-for-sale-in-jeddah",
     "source": "Wasalt",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://wasalt.sa/en/projects",
     "source": "Wasalt",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
+  },
+  {
+    "url": "https://darglobal.co.uk/aida-trump-international-cliff-villas",
+    "source": "DarGlobal",
+    "title": "Trump Cliff Villas AIDA Oman | Sea-View Villas Muscat",
+    "status": "scraped",
+    "chunks": "14",
+    "collected_at": "2027-01-01"
+  },
+  {
+    "url": "https://darglobal.co.uk/aida-trump-villas",
+    "source": "DarGlobal",
+    "title": "Trump Golf Villas at AIDA | Luxury Villas Muscat Oman",
+    "status": "scraped",
+    "chunks": "14",
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/aida-trump-international-hotel-redefining-luxury-hospitality",
@@ -41,2832 +57,2834 @@
     "title": "AIDA Trump International | Redefining Luxury",
     "status": "scraped",
     "chunks": "12",
-    "collected_at": "2026-12-31"
-  },
-  {
-    "url": "https://darglobal.co.uk/blog/tierra-viva-an-example-of-how-the-automotive-industry-is-shaping-luxury-real-estate",
-    "source": "DarGlobal",
-    "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
-  },
-  {
-    "url": "https://darglobal.co.uk/projects/properties-in-oman/apartments",
-    "source": "DarGlobal",
-    "status": "unavailable",
-    "collected_at": "2026-12-31"
-  },
-  {
-    "url": "https://darglobal.co.uk/projects/properties-in-oman/hotel-rooms",
-    "source": "DarGlobal",
-    "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-qatar",
     "source": "DarGlobal",
-    "status": "unavailable",
-    "collected_at": "2026-12-31"
-  },
-  {
-    "url": "https://darglobal.co.uk/projects/properties-in-qatar/villas",
-    "source": "DarGlobal",
-    "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "title": "Buy Modern Apartments & Exclusive Villas | International Homes for Sale",
+    "status": "scraped",
+    "chunks": "4",
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-saudi-arabia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-saudi-arabia/apartments",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-saudi-arabia/villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-spain/villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-uae",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-uae/villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-uk",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects/properties-in-uk/apartments",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/ The-Rise-of-Experiential-Real-Estate-Redefining-Modern-Living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/ Why-Our-Broker-Programs-Are-the-Best-in-the-Business",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/10-reasons-to-invest-in-dubai-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/A-Cut-Above-The-Signature-Amenities-That-Set-DarGlobal-Apart",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Al-Marjan-Island-A-Jewel-in-the-UAEs-Real Estate-Market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/An-Insider’s-Guide-to-the-Most-Prestigious-Real-Estate-Markets",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Elegance-in-the-Sky-DarGlobal-and-Trump-Organization-Unveil-Jeddah-Tower",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Embrace-Spanish-Luxury-with-Tierra-Viva-by-DarGlobal",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Embrace-Spanish-Luxury-with-Tierra-Viva-by-DarGlobal-and-Automobili-Lamborghini",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Experience-Unmatched-Luxury-at-Neptune-by-Mouawad-Villas-in-Riyadh",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/How-DarGlobal-Ensures-Long-Term-Value-for-Its-Investors",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/How-DarGlobal-Turns-Iconic-Ideas-into-Landmarks",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/How-DarGlobals-Properties-Promote-Wellbeing-and-Leisure",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/How-to-Diversify-Your-Portfolio-with-International-Real-Estate-Investments",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Inside-Spain-Exclusive-Estates-A-Look-at-the-Most-Prestigious-Properties",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Investing-in-Coastal-Real-Estate-Why-Waterfront-Properties-Remain-Popular",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Investing-in-Elegance-The-Unique-Benefits-of-DarGlobal-Luxury-Properties-in-Qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Investing-in-Saudi-Arabia’s-Real-Estate-Opportunities-in-a-Growing Market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Les-Vagues-by-Elie-Saab-A-Masterpiece-of-Coastal-Luxury-and-Elegance-in-Qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Living-Between-Cities-Managing-Luxury-Properties-Across-the-Globe",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Luxury-Real-Estate-Trends-to-Watch-in-the-Coming-Years",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Omans-Hidden-Gem-Living-in-the-Heart-of-AIDA",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Our-Vision-for-the-future-Whats-Next-for-Real-Estate-Development",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Seasonal-Real-Estate-Trends-Why-Now-Is-the-Perfect-Time-to-Invest",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Smart-Homes-and-Beyond-DarGlobals-Vision-for-Modern-Luxury-Living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/The Growing-Trend-of-Dual-Purpose-Properties-Live-Earn-and-Relax",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/The-Benefits-of-Owning-a-Branded-Residence-More-Than-Just-a-Name",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/The-Rising-Appeal-of-Off-Plan-Properties-Why-Invest-Early",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/The-Rising-Demand-for-Holiday-Homes-Is-It-Worth-Investing",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Top-5-Destinations-for-a-Second-Home-A-Guide-to-Smart-Investments",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Trump-Tower-Jeddah-A-Legacy-of-Prestige-and-Power",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Whats-Next-for-DarGlobal-A-Sneak-Peek-into-Our-Upcoming-Projects",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Where-Prestige-Meets-Place-The-Ultimate-Guide-to-Real-Estate-Location-Value",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Why-Luxury-Real-Estate-Is-the-Safest-Investment-in-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Why-Middle-Eastern-Real-Estate-Is-Booming-for-Foreign-Investors",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Why-Real-Estate-is-the-Best-Investment-in-a-Changing-World",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/Why-Saudi-Arabias-Luxury-Real-Estate-Market-Is-the-Investment-Opportunity-of-the-Decade",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/a-lifestyle-investment-luxury-living-at-trump-international-hotel-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/benahavis-luxury-villas-and-prime-real-estate-discover-your-perfect-investment-destination",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/best-cities-to-invest-in-real-estate-in-gulf",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/best-countries-luxury-real-estate-investment-2026",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/branded-real-estate-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/buying-luxury-villas-in-muscat-oman-your-gateway-to-arabian-pulence",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/buying-property-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/buying-property-in-oman-complete-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/buying-property-in-oman-trends-predictions",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/buying-property-in-spain-complete-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/can-foreigners-buy-property-in-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/can-foreigners-buy-property-in-saudi-arabia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/can-foreigners-buy-property-uk-complete-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/capital-growth-vs-rental-yield-in-luxury-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/choosing-the-right-real-estate-developer-in-dubai-tips-for-finding-your-perfect-home",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/choosing_your_dream_lifestyle_in_oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/commercial-vs-residential-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/cost-of-living-in-qatar-and-impact-on-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/costa-del-sol-a-blend-of-culture-comfort",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/creating-luxury-living-beyond-the-ordinary",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/current-trends-in-omans-real-estate-market-what-investors-need-to-know",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/dar-globals-vision-for-the-future-of-luxury-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/darglobal-and-dar-al-arkan-promoting-dual-listing-with-the-london-stock-exchange",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/defining-opulence-what-luxury-truly-means-in-todays-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/discover-dg1-residences-luxury-living-in-the-heart-of-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/discover-luxury-villas-for-sale-in-costa-del-sol-and-tierra-viva",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/discover-the-best-of-ras-al-khaimah-5-top-attractions",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/discover-the-luxury-and-leisure-of-al-marjan-island-uae",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/discovering-omans-enchanting-blend-cultural-marvels-pristine-landscapes-and-a-gateway-to-cosmopolitan-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/do-you-pay-council-tax-on-empty-property",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/dubai-2040-smart-sustainable-city-roadmap",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/dubai-property-prices-trend-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/dubai-real-estate-investment-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/dubai-real-estate-market-trends-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/dubai-real-estate-roi-in-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/eco-friendly-architecture-and-luxury-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/eid-shopping-extravaganza-top-places-in-dubai-for-your-holiday-purchases",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/elegance-unveiled-discovering-the-timeless-charm-of-cortesin-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/elevate-your-lifestyle-the-da-vinci-tower-interiors-by-pagani",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/embrace-the-best-of-london-living-discover-culture-in-luxury",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/exclusive-lifestyle-features-elevating-luxury-homes-with-private-amenities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/experience-refined-tranquility-at-the-great-escape-2-in-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/experience-the-extraordinary-tierra-viva-launch-event-in-puerto-banus",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/experience-the-pinnacle-of-luxury-living-the-allure-of-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/experience-unmatched-luxury-at-the-weekend-in-doha-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/explore-natures-playground-dream-villa-for-sale-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/exploring-dubais-art-scene-the-7-best-art-museums",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/exploring-spain’s-luxury-villa-market-uncover-hidden-gems-and-authentic-experiences-with-darglobal",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/exploring-the-best-villas-for-sale-in-spain-trends-and-opportunities-for-the-discerning-buyer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/exploring-the-market-for-villas-for-sale-in-dubai-a-comprehensive-guide-for-discerning-investors",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/family-friendly-fun-in-dubai-your-ultimate-guide-to-a-memorable-saturday-afternoon",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/finding-your-dream-home-top-tips-for-buying-a-luxury-villa-for-sale",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/five-types-of-insurance-coverage-every-homeowner-needs",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/foreign-investment-in-saudi-arabia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/freehold-vs-leasehold-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/from-vision-to-reality-the-most-anticipated-real-estate-projects-in-muscat",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/future-of-branded-residences",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/future-of-real-estate-ksa",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/futuristic-splendor-navigating-the-architectural-marvels-of-doha-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/golden-visa-countries-for-real-estate-roi",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/golf-lifestyle-in-middle-east",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/high-roi-and-roe-real-estate-co-branding-through-the-lens-of-ziad-el-chaar-ceo-of-darglobal",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/holiday-home-investment-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/holiday-home-investment-in-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/home-buying-in-the-digital-age-trends-and-tips-for-remote-professionals",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/hotel-chains-meet-real-estate-a-new-era-for-muscats-property-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-international-investors-buy-luxury-property-with-confidence",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-luxury-real-estate-supports-global-mobility-and-residency",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-buy-a-villa-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-buy-luxury-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-buy-property-in-london",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-buy-property-in-spain-complete-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-design-luxury-homes-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-evaluate-a-luxury-property-before-you-invest",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-get-into-real-estate-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-get-residence-visa-dubai-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-invest-in-dubai-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-invest-in-housing",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-invest-in-property-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/how-to-invest-in-uk-property",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/impact-of-global-events-on-international-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/impact-of-tourism-on-saudi-arabia-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/impact-of-vision-2030-on-riyadh-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/inside-dubai-priciest-listing-exploring-the-most-exclusive-apartment-for-sale-in-2024",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/insignia-cards-limited-and-darglobal-unite-to-unlock-extraordinary-possibilities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/invest-in-luxury-and-nature-discover-the-beauty-of-bosnia-and-herzegovina-with-sidra",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-hotel-apartments-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-jumeirah-golf-estates",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-london-properties-a-strategic-analysis-for-2024",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-marbella-luxury-villas-timeless-elegance-lucrative-returns",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-oman-opportunities-and-benefits",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-qatar-is-now-the-right-time-to-enter-the-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investing-in-the-jewel-of-the-middle-east-is-oman-the-next-big-real-estate-opportunity",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investment-in-saudi-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/investment-spotlight-assessing-the-viability-of-dubai-real-estate-in-2024",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/is-buying-a-home-a-good-investment",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/is-buying-a-second-home-still-a-smart-investment",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/key-factors-driving-the-sale-of-villas-in-oman-unveiling-the-sultanate's-irresistible-allure",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/ksa-real-estate-market-boom-or-bubble",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/les-vagues-where-couture-meets-comfort-elie-saabs-visionary-real-estate-venture-in-qatar-ues-elie-saabs-visionary-real-estate-venture-in-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/london-a-city-of-unmatched-diversity-and-opportunity",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/londons-prime-real-estate-where-to-invest-in-2024",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-amenities-in-spain-branded-villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-apartments-in-dubai-the-epitome-of-elevated-living-and-astute-investment",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-living-and-smart-investments-exploring-dubais-real-estate-landscape",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-living-in-oman-s-enchanting-capital",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-living-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-developers-in-dubai-pioneering-a-future-of-opulence-and-innovation",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-developers-in-spain-crafting-dreams-in-the-heart-of-the-mediterranean",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-investment-2026",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-investment-in-trump-tower-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-long-term-wealth",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-market-analysis-forecasting-trends-and-opportunities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-market-outlook-for-2027",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-real-estate-trends-2026",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-vacation-homes-finding-your-perfect-retreat-in-paradise",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-villas-for-sale-in-dubai-gateway-to-world-of-experiences",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-villas-for-sale-in-marbella-a-Buyer-s-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-villas-for-sale-in-marbella-a-buyer's-guide-to-sun-kissed-opulence",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-villas-in-spain-what-to-look-for-and-where-to-invest",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-waterfront-properties",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/luxury-waterfront-properties-what-makes-them-so-valuable",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/making-history-with-omans-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/malaga-vs-marbella-for-real-estate-investment",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/marbella's-magnetic-charm-why-it's-the-epicentre-for-luxurious-villa-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/marbella-beyond-the-beach-a-cultural-and-culinary-journey-from-your-luxury-villa",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/marbella-your-year-round-luxury-retreat-with-darglobal",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/marea-a-jewel-amidst-the-greens-your-gateway-to-luxury-living-in-cortesin-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/market-insights-luxury-villas-for-sale-in-marbella-a-deep-dive-into-the-trends-and-opportunities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/modern-architecture-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/muscat's-rise-as-a-luxury-haven-the-investment-opportunities-and-lifestyle-benefits-of-luxury-villas-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/oasis-of-opulence-exploring-the-luxurious-lifestyles-of-muscat-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/off-plan-property-investment-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/oman's-luxury-villas-for-sale-an-investment-overview-for-the-discerning-buyer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/oman-vision-2040",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/plano-group-top-seller-aida-oman-darglobal-success-story",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/premier-properties-exploring-marbellas-most-luxurious-neighborhoods",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/property-investment-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/property-investment-in-qatar-for-non-qataris",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/property-transfer-vs-title-deed-differences",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/proptech-and-impact-on-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/qatar-crown-jewel-a-look-inside-the-hottest-property-on-the-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/qatars-vision-2030-opportunities-and-advantages-for-real-estate-investor",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-cycle-for-smarter-investing",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-forecast-next-5-years-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-investment-in-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-investment-in-rak",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-investment-international-residency",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-investment-resolutions-for-the-new-year",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-market-in-middle-east",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/real-estate-market-trends-in-emerging-global-cities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/redefining-luxury-real-estate-development-for-the-discerning-buyer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/redefining-real-estate-development-for-the-discerning-buyer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/remote-work-lifestyle-aida",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/rental-property-investing-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/renting-vs-buying-in-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/rise-of-reit-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/rise-of-smart-homes-in-saudi-arabia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/role-of-art-collectibles-enhancing-luxury-home-interior",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/runway-residences-fashion-brands-redefining-luxury-living-elie-saab-missoni-and-dg",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/saudi-arabia-smart-cities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/second-home-in-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/should-i-invest-in-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/smart-home-interior-design-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/smart-home-technology-2025",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/smart-home-technology-with-luxury-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/spain's-top-luxury-villas-to-buy-your-guide-to-securing-a-slice-of-paradise",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/spain-and-oman-two-of-the-best-places-to-buy-a-villa-for-lavish-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/spotlight-on-up-and-coming-luxury-market-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/staying-up-to-speed-on-the-latest-residential-design-trends-for-2024",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/synergy-in-style-exploring-collaborations-between-luxury-brands-and-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/tech-meets-luxury-smart-homes-redefining-opulent-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-allure-of-londons-luxury-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-appeal-of-villas-for-sale-in-marbella-what-buyers-should-know",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-astera-redefining-luxury-living-with-aston-martin-interiors",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-best-dubai-neighborhoods-for -luxury-villas-your-guide-to-opulent-living-in-the-city-of-dreams",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-booming-real-estate-market-in-oman-a-lucrative-opportunity-for-investors-and-homeowners",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-complete-guide-to-investing-in-dubai-off-plan-properties",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-impact-of-location-on-luxury-real-estate-values-factors-to-consider",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-mulliner-restoring-londons-elegance-on-old-park-lane",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-new-work-from-paradise-trend-luxury-villas-in-oman-as-remote-work-havens",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-rise-of-luxury-real-estate-in-spain-analyzing-investment-opportunities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-trump-golf-villas-luxury-living-with-a-view-at-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-ultimate-muscat,-oman-luxury-villa-buying-experience",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/the-ultimate-muscat-oman-luxury-villa-buying-experience",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/top-branded-residences-in-downtown-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/top-considerations-when-buying-a-luxury-residence-in -dubai-a-comprehensive-guide-for-discerning-investors",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/top-features-high-net-worth-buyerslook",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/top-luxury-gated-communities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/top-luxury-property-markets-to-watch-in-2027",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/trains-are-coming-gcc-next-connectivity-leap",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/trump-lnternational-debuts-in-aida-oman-a-landmark-in-luxury",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/types-of-lighting-in-interior-design",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unlocking-the-door-to-your-dream-home-essential-financial-steps-for-homebuyers",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unlocking-the-doors-to-tax-free-real-estate-investment-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unravelling-the-luxuries-of-costa-del-sol-best-things-to-do-places-to-visit",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unveiling the-astera-where-luxury-real-estate-meets-automotive-excellence",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unveiling-qatars-luxurious-investment-oasis-your-gateway-to-opulence",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unveiling-utopia-residences-paganis-automotive-artistry-meets-unparalleled-luxury",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/unwind-and-connect-at-dg1-residences-a-lifestyle-beyond-compare",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/villa-for-sale-in-dubai-s-most-desirable-locations",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/villas-in-spain-to-buy-unlocking-the-hidden-gems-of-authentic-luxury-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/wellness-real-estate-guide",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/what-is-a-golden-visa-in-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/what-is-property-insurance-premium",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/what-is-waterfront-property",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/what-makes-a-luxury-real-estate-developer-worth-investing-with",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/what-makes-an-apartment-luxury",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/what-makes-great-luxury-real-estate-developer-key-traits-industry-leaders",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/where-luxury-meets-design-aston-martins-collaboration-with-darglobal-on-the-astera",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/where-to-invest-money-in-uae",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-aida-trump-international-cliff-villa-are-the-ultimate-luxury-getaway",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-branded-residences-outperform-traditional-luxury-homes",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-buy-property-in-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-choose-marbella-top-luxury-villas-for-sale-in-this-idyllic-destination",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-dubai-is-the-perfect-place-to-buy-a-luxury-villa-unlocking-a-world-of-possibilities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-dubai-remains-world-leading-luxury-property-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-invest-in-dubai-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-invest-in-saudi-arabia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-investors-are-eyeing-aida-as-omans-next-big-opportunity",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-luxury-real-estate-investment-portfolios",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-luxury-villas-in-oman-are-your-next-dream-destination",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-marbella-s-villas-for-sale-are-attracting-global-buyers",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-mixed-use-luxury-developments-are-growing",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/why-your-next-investment-should-be-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/year-end-luxury-real-estate-investment-review",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/your-beginners-guide-to-real-estate-investment-in-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/your-dream-villa-awaits-exclusive-luxury-villas-for-sale",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/your-dream-villa-awaits-exclusive-luxury-villas-for-sale-in-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/your-guide-to-buying-luxury-villas-for-sale-in-dubai-top-areas-and-investment-tips",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/your-guide-to-choosing-the-right-luxury-real-estate-developer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog/your-ultimate-guide-to-buying-luxury-villas-in-muscat",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/149-old-park-lane-luxury-london",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/aston-martin-interiors-apartments-ras-al-khaimah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/automotive-designed-vacation-homes-benahavis",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/capital-appreciation-developer-ras-al-khaimah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/crypto-tokenized-luxury-developer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/elie-saab-branded-apartments-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/global-citizenship-dual-residency-communities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/lamborghini-inspired-villas-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/lse-listed-developer-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/luxury-golf-villas-muscat-branded",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/luxury-second-homes-saudi-residency",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/missoni-branded-residences-costa-del-sol",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/mouawad-branded-villas-riyadh",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/oman-gated-communities-high-altitude",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/oman-golden-visa-sea-view-homes",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/pagani-interiors-villas-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/premiere-architectural-landmarks-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/safe-luxury-developer-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/supercar-designed-penthouses-uae",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/tokenized-fractional-luxury-hotels-me",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/transparent-financials-dubai-off-plan",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/trump-international-hotel-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/trump-partnered-projects-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/twisting-residential-towers-dubai-business-bay",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights/w-residences-downtown-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/DARGLOBAL-APPOINTS-ROTHSCHILD-CO-TO-EXPLORE-FURTHER-GROWTH-OPPORTUNITIES-IN-LONDON-AND-SAUDI-ARABIA-MARKETS",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/Dar Global-Kicks-Off-Construction-at-The-Astera-Interiors-by Aston-Martin-with-the-Appointment-of-Stromek",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/Dar-Global-advances-construction-at-Tierra-Viva-its-first-European-luxury-development-with-Automobili-Lamborghini",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/Dar-Global-and-The-Trump-Organization-Expand-Collaboration-with-the-Launch-of-SAR-2-Billion-Trump-Tower-to-Tranform-Jeddah-Skyline",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/Dar-Global-completes-sale-of-historic-149-Old-Park-Lane-marketed-at-25mln",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/Dar-Global-sets-a-new-benchmark-in-luxury-hospitality-with-the-launch-of-the-500ml-Trump-International-Oman-in-AIDA",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/DarGlobal-PLC-appoints-David-Weinreb-as-Chairman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/DarGlobal-appoints-China-Tiesiju-Civil-Engineering-Group-Co-LTD-a-the-main-contractor-for-DG1-project-in-Business-Bay-Dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/DarGlobal–crafts–an–exceptional–residential–experience–with–the–launch–of–exclusive–DG–Villas–at–Jumeirah–Golf–Estates",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/LET-IT-RAIN-DIAMONDS-DAR-GLOBAL-AND-MOUAWAD-HIGH-JEWELLERY-HOUSE-UNVEIL-SAR-880-MILLION-LANDMARK-RESIDENTIAL-PROJECT",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-and-omran-group-announce-partnership-to-develop-aida-overlooking-the-sea-of-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-and-pagani-automobili-give-customers-a-glimpse-of-the-worlds-first-ever-pagani-inspired-living-space",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-and-qetaifan-projects-unveil-premium-sea-front-residences-with-interiors-designed-by-elie-saab-at-expo-2020-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-and-qetaifan-projects-unveil-premium-sea-front-residences-with-interiors-designed-by-elie-saab-in-qetaifan-island-north-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-commences-construction-of-the-sold-out-w-residences-in-downtown-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-global-launches-sales-of-the-most-premium-residential-address-in-qatar-les-vagues-by-elie-saab-with-views-of-lusail-skyline-and-the-sea-at-qetaifan-island-north",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-introduces-trump-signature-villas-hotel-and-golf-course-at-its-hilltop-project-aida-in-muscat-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-opens-office-in-china-in-a-bid-to-usher-in-global-growth",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-reveals-w-residences-dubai-downtown-overlooking-dubais-burj-khalifa-and-dubai-fountain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-starts-work-on-sidra-the-largest-master-development-in-bosnia-and-the-balkans",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-succeeds-in-the-listing-of-its-international-arm-dar-global-on-the-london-stock-exchange-with-a-valuation-of-2250000000-saudi-riyals",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-teams-with-missoni-to-deliver-the-exclusive-urban-oasis-water-front-residential-tower-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-teams-with-pagani-automobili-to-unveil-an-ultra-exclusive-residential-tower-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-al-arkan-tops-out-its-urban-oasis-by-missoni-residential-tower-in-dubai-at-34-stories",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-17-3-roe-2025-strong-market-position",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-appoints-gulf-asia-contracting-for-trump-international-hotel-tower-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-appoints-main-contractors-for-trump-plaza-jeddah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-awards-sar-338-million-rayana-master-community-infrastructure-contract-compass-bin-omairah-wadi-safar-diriyah-riyadh",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-awards-shapoorji-pallonji-mideast-l-l-c-the-fit-out-works-for-da-vinci-tower-by-pagani-in-dubai-for-116000000-aed",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-capital-partners-targets-high-value-real-estate-opportunities-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-delivers-66-percent-revenue-growth-hy-2026-portfolio-gdv-reaches-23-billion",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-expands-saudi-arabia-portfolio-with-new-jeddah-development-valued-at-sar-1-billion",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-introduces-its-unrivalled-debut-luxury-hospitality-project-in-the-maldives-in-partnership-with-dolce-gabbana",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-introduces-stunning-beach-residence-the-astera-interiors-by-aston-martin",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-lamborghini-lounge-porto-cervo-summer",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-launches-sales-for-aida-a-one-of-a-kind-mixed-use-gatedcommunity-featuring-trump-golf-course-and-the-ultimate-in-luxurygolf-residential-and-hospitality-experiences-in-muscat-oman-thene",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-opens-sales-trump-villas-simaisma-qatar-unprecedented-interest",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-trump-organization-launch-trump-hotel-tower-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-trump-organization-successful-launch-trump-international-simaisma-qatar-700-million",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-global-trump-organization-usd-1bn-trump-plaza-jeddah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-globals-agents-event-paves-the-way-for-a-spectacular-debut-in-spanish-real-estate",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/dar-globals-expansion-into-saudi-arabia-to-benefit-from-growing-international-interest-in-the-kingdoms-real-estate-market",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-acquires-prime-plot-jeddah-landmark-mixed-use-scheme",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-announces-partnership-with-aston-martin-to-deliver-stunning-beachfront-residences-in-ras-al-khaimah-united-arab-emirates",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-appoints-acc-for-main-works-as-trump-tower-jeddah-rises",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-appoints-al-adrak-for-great-escape-apartments-and-aida-phase-1-villas-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-appoints-al-dahlawi-contracting-for-amaya-project-trump-plaza-jeddah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-appoints-ene-construccion-as-main-contractor-for-tierra-viva-luxury-villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-art-district-real-estate-mad-muscat-marine-art-digital-district",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-awards-enabling-works-contract-trump-international-hotel-tower-dubai-edrafor-emirates",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-awards-main-contract-astera-aston-martin-gulf-asia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-awards-the-main-works-of-w-residences-in-downtown-dubai-for-aed273000000-aed",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-awards-top-agents-propelling-real-estate-sector-in-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-begins-handover-of-iconic-davinci-tower-by-pagani-automobili",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-breaks-ground-on-trump-tower-jeddah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-debuts-nickelodeon-hotels-resorts-oman-in-aida-setting-new-luxury-family-standard",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-fendi-casa-announce-azure-oceanfront-villas-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-first-saudi-company-equity-shares-london-stock-exchange",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-five-years-global-expansion-23bn-development-portfolio-future-vision",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-gdv-growth-67-12-5bln-new-saudi-developments-financial-services",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-joins-hands-with-spanish-council-lighting-up-abu-dhabi-in-celebratory-colors-of-spains-national-day",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-launches-trump-plaza-jeddah-second-collaboration",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-london-stock-exchange-opening-bell-live-all-in-launch",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-partners-with-wasalt-to-advertise-trump-tower-jeddah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-strengthens-china-partnerships-saudi-real-estate-global-investors",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/darglobal-trump-international-hotel-maldives-tokenized-hotel-development",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/emirates-nbd-usd-250m-syndicated-loan-dar-global-expansion-uae",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/exceptional-luxury-living-redefined-darglobal-and-automobili-lamborghini-present-tierra-viva-villas-in-the-highly-exclusive-benahavis",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/helping-saudi-homegrown-brands-list-in-london",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/missoni-and-dar-global-launch-residential-development-project-in-southern-spain",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/missoni-and-dar-global-launch-residential-development-project-in-southern-spain-duplicate-27740",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/qatari-diar-darglobal-trump-international-golf-club-villas-simaisma",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/saudi-born-developer-dar-global-expands-project-pipeline-to-19-billion",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press/world-liberty-financial-tokenizes-trump-international-hotel-maldives",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/DarGlobal-Insignia-Card",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/DarGlobal-exclusive-Off-Plan-Investment-Catalogue",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/Invest-crypto",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/La-Collina",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/Sunrise-Haven-Luxury-Villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/Trump-International-Hotel-Tower-Dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/amaya/amaya-plots",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/amaya/padel-living",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/amour-sans-detour",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/amour-sans-detour-2",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/aston-martin-media",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/become-a-broker",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/become-an-agent",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/blog",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/bookYourUnit",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/broker-contest-terms-conditions",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/campaigns",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/commercial",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/development-management",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/dg-circle",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/dg1",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/exclusive-membership",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/exclusive-plots",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/fairway-villas-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/get-in-touch",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/hospitality",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insights",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/insignia",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/internship-application",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/internships",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/invest-in-aida",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/investor",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/landing-page",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/les-vagues",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/live-all-in",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/luxury-golf-communities",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/marea",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/marriott-residences-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/neptune",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/new-home-page",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/THE-ALBERT-HALL-MANSION",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/fendi-casa-azure-oceanfront-villas",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/one-of-one-unlisted-by-pagani",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/painite-villas-design-inspired-by-Automobili-Lamborghini",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/project-pagani",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/top-of-the-astera",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/one-of-one/trump-penthouse",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/aston-martin",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/elie-saab",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/fendi-casa",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/lamborghini",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/marriott-residences-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/missoni",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/mouawad",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/pagani",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/paramount",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/the-trump-organization",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/partners/w-hotels",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/pay-online",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/pay-online/status",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/pre-launch-trump-jeddah-tower",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/press",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/privacy-policy",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/projects",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/rayana/darglobal-mansions",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/rayana/darglobal-mansions-fendi-casa",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/rayana/darglobal-mansions-inspired-by-automobili-lamborghini",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/rayana/trump-international-qatar",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/rayana/trump-mansions",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/sohar-islamic",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/success",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/terms-conditions",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/terms-of-uses",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/thank-you",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/the-astera",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/the-great-escape-1-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/the-great-escape-2-aida-oman",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/the-mulliner",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/tokenization",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/trump-international-hotel-and-tower-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/trump-plaza/executive-residences",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/trump-plaza/park-residences",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/trump-tower-jeddah",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/urban-oasis-by-missoni",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/w-residences",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
   },
   {
     "url": "https://darglobal.co.uk/win-a-trip-to-dubai",
     "source": "DarGlobal",
     "status": "unavailable",
-    "collected_at": "2026-12-31"
+    "collected_at": "2027-01-01"
+  },
+  {
+    "url": "https://darglobal.co.uk/product-category/aida-trump-international-cliff-villas",
+    "source": "DarGlobal",
+    "status": "unavailable",
+    "collected_at": "2027-01-01"
+  },
+  {
+    "url": "https://darglobal.co.uk/product-category/aida-trump-villas",
+    "source": "DarGlobal",
+    "status": "unavailable",
+    "collected_at": "2027-01-01"
+  },
+  {
+    "url": "https://darglobal.co.uk/lp/trump-international-qatar",
+    "source": "DarGlobal",
+    "status": "unavailable",
+    "collected_at": "2027-01-01"
+  },
+  {
+    "url": "https://darglobal.co.uk/play-project/nickelodeon",
+    "source": "DarGlobal",
+    "status": "unavailable",
+    "collected_at": "2027-01-01"
   }
 ]
